@@ -1,0 +1,37 @@
+{
+  "slayer_masters": [
+    {
+      "name": "Turael",
+      "location": "Taverley",
+      "slayerLevel": 1,
+      "combatLevel": 1,
+      "area": {
+        "sw_position": {"x": 2931, "y": 3434, "z": 0},
+        "ne_position": {"x": 2935, "y": 3438, "z": 0}
+      },
+      "tasks": ["Crawling Hand", "Cave Bug", "Cave Crawler", "Banshee"]
+    },
+    {
+      "name": "Mazchna",
+      "location": "Canifis",
+      "slayerLevel": 20,
+      "combatLevel": 1,
+      "area": {
+        "sw_position": {"x": 3510, "y": 3475, "z": 0},
+        "ne_position": {"x": 3515, "y": 3480, "z": 0}
+      },
+      "tasks": ["Cave Slime", "Rockslug", "Desert Lizard", "Hill Giant"]
+    },
+    {
+      "name": "Vannaka",
+      "location": "Edgeville",
+      "slayerLevel": 40,
+      "combatLevel": 1,
+      "area": {
+        "sw_position": {"x": 3142, "y": 3509, "z": 0},
+        "ne_position": {"x": 3145, "y": 3513, "z": 0}
+      },
+      "tasks": ["Moss Giant", "Fire Giant", "Bloodveld", "Basilisk"]
+    }
+  ]
+}
